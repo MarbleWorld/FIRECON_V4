@@ -1,0 +1,10 @@
+name = "firecon-data"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+[vars]
+MODE = "graph"
+PUBLIC_ORIGIN = "https://marbleworld.github.io"
+# For R2 mode, change MODE to "r2", and uncomment the following binding.
+# [[r2_buckets]]
+# binding = "RASTERS"
+# bucket_name = "firecon-rasters"
